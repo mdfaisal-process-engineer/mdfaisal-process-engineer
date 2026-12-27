@@ -1,16 +1,21 @@
-## Hi there 👋
+# MD Faisal
 
-<!--
-**MdFaisalontransition/MdFaisalontransition** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Process Engineer | Oil & Gas | FPSO Topsides | Process Design & Safety
 
-Here are some ideas to get you started:
+I work on process engineering for oil and gas facilities, with interests in equipment sizing, process simulation, operational improvement and decarbonisation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+[Process Engineering Portfolio](https://github.com/MdFaisalontransition/process-engineer-portfolio) — an interactive portfolio with project case studies, equipment design calculators, rotatable equipment models and a browser-based steady-state process simulator.
+
+## Engineering focus
+
+- Process design and equipment sizing
+- Oil and gas separation and compression
+- Process safety and relief systems
+- Process simulation and optimisation
+- Emissions reduction and closed vent systems
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mdfaisal321)
