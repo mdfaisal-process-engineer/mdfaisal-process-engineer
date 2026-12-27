@@ -6,7 +6,7 @@ I work on process engineering for oil and gas facilities, with interests in equi
 
 ## Featured project
 
-[Process Engineering Portfolio](https://github.com/MdFaisalontransition/process-engineer-portfolio) — an interactive portfolio with project case studies, equipment design calculators, rotatable equipment models and a browser-based steady-state process simulator.
+[Process Engineering Portfolio](https://github.com/mdfaisal-process-engineer/process-engineer-portfolio) — an interactive portfolio with project case studies, equipment design calculators, rotatable equipment models and a browser-based steady-state process simulator.
 
 ## Engineering focus
 
